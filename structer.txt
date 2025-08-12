@@ -1,0 +1,19 @@
+# SARANE Folder Structure Plan
+
+# ├── sarane/
+# │   ├── __init__.py
+# │   ├── main.py                ← This merges all modules together and runs the assistant
+# │   ├── dependencies.py        ← All import dependencies
+# │   ├── gui/
+# │   │   └── orb_gui.py         ← GUI pulse orb and response window
+# │   ├── core/
+# │   │   ├── speech.py          ← Speech engine and sound functions
+# │   │   └── recognizer.py      ← Speech recognition related logic
+# │   ├── tasks/
+# │   │   ├── system_tasks.py    ← Functions: open cmd, notepad, calculator etc.
+# │   │   ├── media.py           ← Music/video commands
+# │   │   ├── browser.py         ← Web search and open URL commands
+# │   │   ├── utilities.py       ← Screenshot, remember note, recycle bin etc.
+# │   │   └── control.py         ← Volume/brightness control + smart detection
+# │   ├── utils/
+# │   │   └── helpers.py         ← Common helpers like extract_number
